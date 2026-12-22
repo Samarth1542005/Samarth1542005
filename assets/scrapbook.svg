@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title">
+  <title id="title">Samarth Raut’s portfolio. A red scrapbook with a ticket from Pune, a paper clip and a handwritten invitation to open it.</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#dacfb8" stroke-width="1.5"/></pattern>
+    <pattern id="lines" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H12" fill="none" stroke="#f0c78b" stroke-width="2" opacity=".28"/></pattern>
+    <pattern id="code" width="13" height="12" patternUnits="userSpaceOnUse"><path d="M1 0V12M5 0V12M10 0V12" stroke="#272721" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="720" height="480" fill="#f6eedc"/><rect width="720" height="480" fill="url(#grid)"/>
+  <g transform="rotate(-7 357 240)">
+    <rect x="119" y="77" width="484" height="361" rx="13" fill="#392921" opacity=".15"/>
+    <rect x="108" y="64" width="485" height="360" rx="12" fill="#492318"/>
+    <rect x="119" y="72" width="467" height="344" rx="10" fill="#f5e6c4"/>
+    <path d="M132 411H579M132 406H579M132 401H579" stroke="#ad8e6d" stroke-width="2"/>
+    <path d="M470 360H507V461L489 441L470 461Z" fill="#274f65"/>
+    <rect x="106" y="45" width="480" height="353" rx="12" fill="#b94125"/>
+    <rect x="106" y="45" width="480" height="353" rx="12" fill="url(#lines)"/>
+    <path d="M152 45V398" stroke="#772819" stroke-width="5"/><path d="M163 54V390" stroke="#e3b38a" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M203 126L547 123L545 282L207 286Z" fill="#f7eedc"/>
+    <path d="M212 134H537V273H212Z" stroke="#703721" stroke-width="2" fill="none"/>
+    <g text-anchor="middle" fill="#2a2923">
+      <text x="375" y="171" font-family="monospace" font-size="20" letter-spacing="3">SAMARTH RAUT</text>
+      <text x="372" y="241" font-family="Georgia,serif" font-size="66" letter-spacing="-3" font-style="italic">Portfolio.</text>
+    </g>
+    <path d="M268 252Q350 242 466 255" stroke="#b94125" stroke-width="4" fill="none"/>
+    <path d="M216 100V44C216 16 254 16 254 44V146C254 166 225 166 225 146V57C225 41 243 41 243 57V130" stroke="#2b2924" stroke-width="5" fill="none"/>
+    <path d="M538 45V398" stroke="#282d2a" stroke-width="13"/>
+    <text x="200" y="358" fill="#f8dfab" font-size="22" font-family="monospace" letter-spacing="3">PUNE • IN</text>
+  </g>
+  <g transform="translate(395 282) rotate(9)">
+    <path d="M0 0H269V48Q247 64 269 80V126H0V80Q22 64 0 48Z" fill="#f8cf7f" stroke="#814423" stroke-width="2"/>
+    <path d="M191 4V122" stroke="#352b20" stroke-width="2" stroke-dasharray="4 5"/>
+    <rect x="205" y="15" width="40" height="96" fill="url(#code)"/>
+    <text x="28" y="42" font-family="monospace" letter-spacing="3" font-size="21">ADMIT ONE</text>
+    <text x="27" y="94" font-family="Georgia,serif" font-weight="bold" font-size="38" fill="#392619">OPEN</text><path d="M150 92L173 69M151 69H173V91" stroke="#392619" stroke-width="4" fill="none"/>
+  </g>
+  <g fill="none" stroke="#265777" stroke-width="5" stroke-linecap="round"><path d="M671 130C615 127 602 190 645 178S634 107 610 268M590 235L610 272L637 245"/><path d="M40 172L74 185M50 124L82 161M91 113L98 143"/></g>
+  <text x="27" y="40" font-family="monospace" font-size="20" letter-spacing="2" fill="#265777">FIG. 04</text>
+</svg>

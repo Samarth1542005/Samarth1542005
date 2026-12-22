@@ -1,169 +1,108 @@
-<div align="center">
+<a href="https://samarthraut.netlify.app/">
+  <img src="./assets/cover.png" width="100%" alt="Samarth Raut, full-stack developer and AI &amp; Data Science student in Pune. Open my interactive portfolio." />
+</a>
 
-# Hi, I'm Samarth Raut 👋
+<p align="center">
+  <a href="https://samarthraut.netlify.app/"><strong>Open my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/samarth-raut-028835281/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://samarthraut.netlify.app/resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="mailto:rautsamarth282@gmail.com?subject=Project%20enquiry"><strong>Work with me</strong></a>
+</p>
 
-### Full-Stack Developer · B.E. AI & Data Science @ PICT Pune
+## Pick a project
 
-<br/>
+I’m Samarth, a full-stack developer studying AI &amp; Data Science at **PICT Pune**. Give me a messy workflow and I’ll usually start by asking, *“Can you show me the part you have to do twice?”*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samarth-raut-028835281)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://patient-management-system-six-teal.vercel.app)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/SamarthRaut154)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/users/samarth_raut)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rautsamarth282@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alphasignal-tau.vercel.app/"><img src="./assets/alphasignal.webp" width="100%" alt="Open AlphaSignal, showing a Reliance price chart and its technical indicators" /></a>
+      <h3>01 &nbsp; AlphaSignal</h3>
+      <p><strong>Good news. Falling stock. Why?</strong></p>
+      <p>Pick a ticker and compare the price chart with the headlines. I put FinBERT’s reading of the news next to a seven-day forecast so you can spot when the two disagree.</p>
+      <p><a href="https://alphasignal-tau.vercel.app/">Live app</a> · <a href="https://samarthraut.netlify.app/projects/alphasignal">How it works</a> · <a href="https://github.com/Samarth1542005/alphasignal">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://patient-management-system-six-teal.vercel.app/"><img src="./assets/medicare.webp" width="100%" alt="Open MediCare, showing the appointment calendar and patient portal" /></a>
+      <h3>02 &nbsp; MediCare</h3>
+      <p><strong>Where’s last month’s prescription?</strong></p>
+      <p>I built both sides of a clinic visit. A patient books a slot, the doctor sees it on their schedule, and the patient can find the prescription again after the visit.</p>
+      <p><a href="https://patient-management-system-six-teal.vercel.app/">Live app</a> · <a href="https://samarthraut.netlify.app/projects/medicare">How it works</a> · <a href="https://github.com/Samarth1542005/patient-management-system">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="#inside-deepshield"><img src="./assets/deepshield.svg" width="100%" alt="DeepShield film poster. Sixth out of 400+ teams at IgnitionVerse. Jump to the model notes." /></a>
+      <h3>03 &nbsp; DeepShield</h3>
+      <p><strong>What gave the fake away?</strong></p>
+      <p>Our hackathon team built a detector that explains what looked or sounded suspicious. We placed <strong>6th out of 400+ teams</strong> at IgnitionVerse.</p>
+      <p><a href="#inside-deepshield">See the clues ↓</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://samarthraut.netlify.app/"><img src="./assets/scrapbook.svg" width="100%" alt="Open my personal portfolio, a red scrapbook with a ticket from Pune" /></a>
+      <h3>04 &nbsp; Personal portfolio</h3>
+      <p><strong>Go ahead, mess up the photos.</strong></p>
+      <p>I turned my work into a scrapbook with a little bit of Pune tucked inside. Drag a project photo, open a case study, or pick what you’d like me to build.</p>
+      <p><a href="https://samarthraut.netlify.app/#work">Flip through it</a> · <a href="https://github.com/Samarth1542005/Portfolio-">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-<br/>
+## A two-line mystery from NexFellow
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=6E9EF7&center=true&vCenter=true&width=650&lines=Building+scalable+full-stack+applications+%F0%9F%9A%80;PERN+%7C+MERN+%7C+TypeScript+%7C+AI+Integration;SDE+Intern+%40+PHICSIT+InfoTech+Pvt.+Ltd;NDA+Cleared+%7C+Top+1.1%25+MHT-CET+%7C+CGPA+9.333;300%2B+LeetCode+Problems+%7C+CodeChef+Peak+1572)](https://github.com/Samarth1542005)
+During my internship at **PHICSIT InfoTech**, I worked on [NexFellow](https://nexfellow.com/). One of the trickiest bugs was a request that reached the server but missed its handler. Here’s a tiny version you can solve in your head.
 
-<br/>
+```js
+router.get("/:slug", showCommunity)
+router.get("/quizzes", listQuizzes)
+```
 
-![Profile Views](https://komarev.com/ghpvc/?username=Samarth1542005&label=Profile+Views&color=6E9EF7&style=flat-square)
+**You request `GET /quizzes`. Which handler runs first?**
 
-</div>
+<details>
+<summary><strong>Reveal the answer</strong></summary>
 
----
+`showCommunity` gets first dibs. Express checks routes in order, and `quizzes` is a perfectly valid value for `:slug`. If that handler sends a response, the quiz handler never runs.
 
-## About
+Put the specific route first. I’d also test a real community slug alongside `/quizzes` so the fix keeps both paths working.
 
-Software engineer and final-year B.E. student in AI & Data Science at **PICT Pune** (CGPA: 9.333). I build production-grade full-stack systems with clean architecture — currently interning at **PHICSIT InfoTech**, where I own backend design, API security, and data pipeline work on the PERN stack. Alongside web development, I apply ML/AI to practical problems and compete actively in DSA.
+On NexFellow I fixed route conflicts and mismatched API prefixes across the feed, quizzes and communities. I also built the signup flow so people could go back a step without losing their answers.
 
-- 🏛️ **Pune Institute of Computer Technology** — B.E. AI & DS, 2023–2027
-- 💼 **SDE Intern**, PHICSIT InfoTech Pvt. Ltd — Feb 2026 – May 2026
-- 🏆 Top **1.1%** in MHT-CET &nbsp;|&nbsp; NDA 151 Written Cleared &nbsp;|&nbsp; SSB Recommended, 33 SSB Bhopal
-- 🎯 **Department Head**, AI & DS — Training & Placement Cell, PICT
-- 📍 Pune, Maharashtra, India
+</details>
 
----
+<details>
+<summary><strong>Another build at PHICSIT · Can the leaderboard update itself?</strong></summary>
 
-## Tech Stack
+For the Campus Ambassador Portal, I designed the data model and built the API that records activity. A background job turns those records into rankings, so nobody has to recalculate the board by hand. I used Prisma and SQL for the activity logs and role-based permissions to control who could change them.
 
-<div align="center">
+</details>
 
-**Languages**
+### Inside DeepShield
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,html,css&theme=dark" />
+A frame can look convincing until you check the edges of a face. A voice can give you an entirely different clue. Here’s how our team split up the problem.
 
-**Frameworks & Libraries**
+- **Picture** · We checked facial landmarks, skin texture and blending artifacts alongside two vision models, ViT and SigLIP.
+- **Sound** · A separate wav2vec 2.0 model checked the audio for signs of a synthetic voice.
+- **Explanation** · We used Llama to put the findings into plain language so someone could question the verdict.
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap&theme=dark" />
+<details>
+<summary><strong>Open my notebook · Tech choices and coding practice</strong></summary>
 
-**Databases & Infrastructure**
+| What I built | What I reached for |
+| --- | --- |
+| AlphaSignal’s research dashboard | React, FastAPI, TensorFlow, FinBERT, PostgreSQL |
+| MediCare’s booking and records flow | React, Node.js, Express, Prisma, Supabase |
+| MediCare’s report analysis feature | MedGemma for PDFs and X-rays |
+| The draggable portfolio | Next.js, TypeScript, Motion, Tailwind CSS, Netlify |
 
-<img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,prisma,supabase,docker&theme=dark" />
+I’m in the **PICT class of 2027**. Between builds, I’ve solved **400+ problems** on [LeetCode](https://leetcode.com/u/SamarthRaut154/) and reached a peak rating of **1572** on [CodeChef](https://www.codechef.com/users/samarth_raut).
 
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,postman,figma,vscode&theme=dark" />
-
-</div>
-
----
-
-## Experience
-
-**Software Development Intern — PHICSIT InfoTech Pvt. Ltd** &nbsp; `Feb 2026 – May 2026`
-
-- Architected a scalable **Campus Ambassador Portal** end-to-end on the PERN stack — 18+ secure REST API endpoints with JWT authentication and Role-Based Access Control (RBAC)
-- Built an **automated Leaderboard Engine** using OOP-based background processing to compute rankings in real-time, with focus on code optimisation and performant query design
-- Used **Prisma ORM** for type-safe database modelling with complex SQL queries, improving debugging and performance for activity logs
-
----
-
-## Projects
-
-### [MediCare — Patient Management System](https://patient-management-system-six-teal.vercel.app) &nbsp; `Live ↗`
-`React` &nbsp;`Node.js` &nbsp;`Express` &nbsp;`Prisma` &nbsp;`PostgreSQL` &nbsp;`Supabase` &nbsp;`Groq LLaMA` &nbsp;`Zustand` &nbsp;`Tailwind CSS`
-
-Full-stack healthcare platform with dual portals for doctors and patients.
-- Secure RBAC with JWT auth, Supabase email verification, and **NMC-verified doctor badges**
-- **AI Symptom Checker & Medical Report Analyzer** via Groq LLaMA — conditions, severity levels, specialist routing, PDF/X-ray support
-- Doctor portal: appointments, prescriptions, patient management, live dashboards
-- Patient portal: booking, vitals tracking, prescription history, medical records
-- Deployed on **Vercel + Render + Supabase**
-
----
-
-### AlphaSignal — AI Stock Predictor &nbsp; [`GitHub ↗`](https://github.com/Samarth1542005)
-`React.js` &nbsp;`FastAPI` &nbsp;`TensorFlow` &nbsp;`FinBERT` &nbsp;`PostgreSQL`
-
-- Trained a two-layer **LSTM** on 2 years of OHLCV data with RSI/MACD indicators for on-demand 7-day price forecasts
-- Used **FinBERT** to score live news sentiment and pipe into a BUY/SELL/HOLD recommendation engine
-- Multi-source news fetching with fallback chain (NewsAPI → Yahoo RSS → Finnhub); deployed on **Hugging Face Spaces + Vercel**
-
----
-
-### DeepShield — Deepfake Detection &nbsp; `🏆 6th / 400+ teams — IgnitionVerse Hackathon`
-`React` &nbsp;`FastAPI` &nbsp;`PyTorch` &nbsp;`ViT` &nbsp;`SigLIP` &nbsp;`Groq LLaMA`
-
-- Multi-modal detection pipeline: 6 engines across facial landmarks, skin texture, frequency artifacts, blend boundaries, and compression forensics
-- **Ensemble of fine-tuned ViT + SigLIP** for image/video; wav2vec2 for audio deepfakes
-- Groq LLaMA generates natural-language explanations of detection verdicts
-
----
-
-## Competitive Programming
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/SamarthRaut154?theme=dark&font=source_code_pro&ext=heatmap)](https://leetcode.com/u/SamarthRaut154/)
-
-</div>
-
-| Platform | Stats |
-|---|---|
-| 🟡 **LeetCode** | [306+ problems](https://leetcode.com/u/SamarthRaut154/) — DSA, Graph Theory, Dynamic Programming |
-| 🟤 **CodeChef** | Peak Rating **1572** (Starters 246) |
+</details>
 
 ---
 
-## Achievements & Leadership
+### What’s the one thing your team still does by hand?
 
-| | |
-|---|---|
-| 🎓 **CGPA** | 9.333 / 10 — PICT Pune |
-| 📊 **MHT-CET** | Top 1.1% across Maharashtra |
-| 🪖 **NDA / SSB** | NDA 151 Written Cleared · Recommended by 33 SSB, Bhopal |
-| 🏆 **IgnitionVerse Hackathon** | 6th place out of 400+ teams |
-| 🎙️ **TEDx PICT** | Core Member — Operations, Curation & Content |
-| 📋 **T&P Cell** | Department Head, AI & DS |
-| 🏫 **Class Representative** | TE12, PICT (2024 – Present) |
+I’m open to freelance projects and full-stack or AI engineering roles. If you’re planning a booking portal, a dashboard or a new feature for an existing app, tell me how the work gets done today. A rough sketch is plenty.
 
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Samarth1542005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6E9EF7&icon_color=6E9EF7&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Samarth1542005&theme=tokyonight&hide_border=true&background=0d1117&ring=6E9EF7&fire=6E9EF7&currStreakLabel=6E9EF7" width="48%"/>
-
-<br/><br/>
-
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Samarth1542005&theme=tokyonight" width="96%"/>
-
-</div>
-
----
-
-## Contribution Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samarth1542005/Samarth1542005/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Samarth1542005/Samarth1542005/output/github-snake.svg" alt="GitHub Contribution Snake" />
-  </picture>
-</div>
-
----
-
-<div align="center">
-
-**Open to SDE, full-stack, and AI/ML roles — placements starting August 2026.**
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samarth-raut)
-[![Email](https://img.shields.io/badge/Send%20a%20Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rautsamarth282@gmail.com)
-
-
-
-</div>
+**[Start a project](mailto:rautsamarth282@gmail.com?subject=Project%20enquiry&body=Hi%20Samarth%2C%0A%0AToday%20we%20do%20this%20by%20hand%3A%20%0AWe%20want%20to%20make%20it%20easier%20for%3A%20%0AIdeal%20timeline%3A%20)** &nbsp; · &nbsp; [See what I build](https://samarthraut.netlify.app/#services) &nbsp; · &nbsp; [rautsamarth282@gmail.com](mailto:rautsamarth282@gmail.com)

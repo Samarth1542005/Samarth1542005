@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-labelledby="title">
+  <title id="title">DeepShield. A film frame with a face split between a print and a digital scan. Sixth of over 400 teams.</title>
+  <defs>
+    <pattern id="film" width="40" height="30" patternUnits="userSpaceOnUse">
+      <rect x="9" y="7" width="23" height="16" rx="3" fill="#ded6b9"/>
+    </pattern>
+    <pattern id="tone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.1" fill="#142d38"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke="#a3c5c6" fill="none" opacity=".4"/>
+    </pattern>
+    <clipPath id="left"><path d="M0 0H360V480H0Z"/></clipPath>
+    <path id="face" d="M360 69C294 69 251 106 256 180Q232 166 249 222Q253 236 267 237L279 277Q287 296 333 323Q360 337 387 323Q433 296 441 277L453 237Q467 236 471 222Q488 166 464 180C469 106 426 69 360 69Z"/>
+  </defs>
+  <rect width="720" height="480" fill="#102631"/>
+  <path fill="url(#film)" d="M0 0H720V30H0ZM0 450H720V480H0Z"/>
+  <rect x="12" y="36" width="696" height="408" rx="5" fill="#235364"/>
+  <rect x="12" y="36" width="696" height="408" fill="url(#grid)"/>
+  <circle cx="360" cy="204" r="145" fill="#153949"/>
+  <g stroke="#e5e3cf" stroke-width="2" fill="none">
+    <use href="#face"/>
+    <path d="M360 70V331M264 141L310 118L360 140L415 118L456 141L405 158L360 148L310 158L264 141M360 90L415 118L405 158L442 194L460 161M401 198L442 194L456 216L410 244L401 198L366 217L360 148M360 227L382 222L410 244L404 265L441 277L410 244M404 265L388 293L360 324L360 274L404 265L360 254M380 177L407 165L438 176L408 188Z"/>
+  </g>
+  <g clip-path="url(#left)">
+    <use href="#face" fill="#f1e5c4"/>
+    <path fill="url(#tone)" d="M239 160L306 92L275 168L300 201L292 233L350 318L332 346L243 270Z"/>
+    <path fill="#132b36" d="M249 171Q225 85 294 73Q311 42 364 65L365 112Q330 106 274 155L260 188ZM277 161Q305 140 339 160L336 170Q304 157 277 161M280 179Q309 161 337 182Q305 196 280 179M348 171L337 223L360 230L345 214M318 262L350 253L365 257L365 266ZM326 271L365 274V280Z"/>
+    <circle cx="309" cy="179" r="4" fill="#f1e5c4"/>
+  </g>
+  <g fill="#f8bc55">
+    <circle cx="415" cy="118" r="5"/><circle cx="405" cy="158" r="5"/><circle cx="407" cy="176" r="6"/><circle cx="442" cy="194" r="5"/><circle cx="401" cy="198" r="5"/><circle cx="410" cy="244" r="5"/><circle cx="404" cy="265" r="5"/><circle cx="388" cy="293" r="5"/><circle cx="382" cy="222" r="5"/>
+  </g>
+  <path d="M204 107V62H248M472 62H516V107M204 282V327H248M472 327H516V282M360 53V338" fill="none" stroke="#f8bc55" stroke-width="4"/>
+  <g font-family="monospace" fill="#eee6ce" font-size="20" letter-spacing="2">
+    <text x="39" y="82">FIG. 03</text>
+    <text x="39" y="247" transform="rotate(-90 39 247)">AUDIO</text>
+    <text x="676" y="172" transform="rotate(90 676 172)">VIDEO</text>
+  </g>
+  <path d="M54 199H72L80 186L90 220L102 143L115 262L129 162L142 213L150 177L159 199H185M537 199H550L560 165L570 231L581 144L592 251L605 162L618 228L630 185L640 199H658" stroke="#f8bc55" stroke-width="4" fill="none"/>
+  <text x="360" y="413" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="83" letter-spacing="-3" fill="#fff1d3">DeepShield</text>
+  <g transform="translate(609 90) rotate(10)" fill="#122e3c">
+    <circle r="75" fill="#f6bd5e" stroke="#142f3c" stroke-width="4"/><circle r="66" fill="none" stroke="#142f3c" stroke-width="2" stroke-dasharray="4 3"/>
+    <text y="7" text-anchor="middle" font-family="Georgia,serif" font-size="55" font-weight="bold">6th</text>
+    <text y="34" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold">400+ TEAMS</text>
+  </g>
+</svg>
